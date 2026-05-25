@@ -1,0 +1,30 @@
+[project]
+name = "forex_trading_bot"
+version = "0.1.0"
+description = "Modular Forex trading bot for Exness demo with auto-evaluation and technical indicators."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+keywords = ["forex", "trading", "exness", "technical analysis", "algorithmic trading"]
+
+[project.dependencies]
+pandas = "^2.0"
+numpy = "^1.26"
+scipy = "^1.12"
+python-dateutil = "^2.8"
+requests = "^2.31"
+MetaTrader5 = "^8.0"
+openai = "^1.3"
+anthropic = "^0.7"
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "pytest-cov>=4.0",
+  "ruff>=0.0.280",
+  "mypy>=1.10"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
